@@ -1,5 +1,5 @@
 export function formatCurrency(value) {
-    return (Number(value) || 0).tolocaleString('pt-BR', {
+    return (Number(value) || 0).toLocaleString('pt-BR', {
         style: 'currency',
         currency: 'BRL',
     });
@@ -10,5 +10,5 @@ export function parseCurrency(value) {
 }
 
 export function formatDate(value) {
-    return value ? new Date(value).tolocaleDateString('pt-BR') : '';
+    return value ? new Date(value).toLocaleDateString('pt-BR') : '';
 }
